@@ -83,4 +83,6 @@ public final class RentalService {
         return repository.findByPropertyId(propertyId).stream()
                 .noneMatch(contract -> contract.overlaps(startDate, endDate));
     }
+
+    // Нарушение правила LineLength: эта строка специально сделана длиннее ста двадцати символов, чтобы Checkstyle завершился ошибкой.
 }
