@@ -34,3 +34,4 @@ java -jar target\rental-service-1.0-SNAPSHOT.jar
 | EmptyCatchBlock | пустой catch запрещён |
 
 Локальный эксперимент: комментарий длиннее 120 символов в `RentalService.java`, строка 87, правило `LineLength` (найдено 134 символа). `mvn checkstyle:check` завершился с BUILD FAILURE. Строка удалена, повторный запуск дал 0 нарушений. Для Jenkins этот эксперимент нужно повторить отдельным commit после первого push.
+ывапролд
